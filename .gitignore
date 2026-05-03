@@ -1,0 +1,48 @@
+/venv/
+/build/
+/dist/
+/data/
+/docs/
+/tests/
+/examples/
+/scripts/
+/configs/
+/logs/
+/notebooks/
+/results/
+/models/
+/checkpoints/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build artifacts
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Local environment and secrets
+.env
+.env.*
+*.local
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Hugging Face and model caches
+.cache/
+hf_cache/

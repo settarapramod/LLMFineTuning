@@ -1,0 +1,20 @@
+{
+  "queries": [
+    {
+      "question": "Why does chunk overlap matter in RAG?",
+      "relevant_doc_ids": ["chunking-basics"]
+    },
+    {
+      "question": "How does hybrid retrieval improve retrieval quality?",
+      "relevant_doc_ids": ["retrieval-strategies"]
+    },
+    {
+      "question": "What does MMR help with during context selection?",
+      "relevant_doc_ids": ["retrieval-strategies"]
+    },
+    {
+      "question": "Why should we evaluate RAG using recall and MRR?",
+      "relevant_doc_ids": ["rag-evaluation"]
+    }
+  ]
+}
